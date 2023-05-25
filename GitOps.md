@@ -1,11 +1,10 @@
-# GitOps
+# Introduction
 The aim of this project is to build from nothing a production-like Kubernetes cluster on a unique machine, in a full GitOps way.
 
-## Considerations
-In real life, Kubernetes clusters are not on a unique machine. This project is more for training, experimenting, sharing, rather than hosting critical applications.
+In real life, Kubernetes clusters are not on a unique machine. So, this project is more for training, experimenting, sharing, rather than really hosting critical applications.
 
-## Let'go !
-### Build
+# Let'go !
+## Build
 Here are the ordered pages to follow for building the infrastructure :
 1. Order an OVH dedicated server
 2. Create the different needed SSH keys
@@ -19,6 +18,6 @@ Here are the ordered pages to follow for building the infrastructure :
 10. Configure pfSense
 11. Create the Rocky Linux VM template
 
-### Run
+## Run
 Here are the different pages to follow for operating the solution :
 * Deploy a Rocky Linux VM
