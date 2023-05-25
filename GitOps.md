@@ -8,7 +8,7 @@ In real life, Kubernetes clusters are not on a unique machine. So, this project 
 Here are the ordered pages to follow for building the infrastructure :
 1. Order an OVH dedicated server
 2. Create the different needed SSH keys
-3. Set the GitHub secrets and environment variables
+3. [[Set the GitHub secrets and environment variables|Set GitHub secrets and environment variables]]
 4. Install the OVH dedicated server
 5. Create the Ansible user on the OVH dedicated server
 6. Create the Proxmox admin user on the OVH dedicated server
